@@ -1,0 +1,38 @@
+# Brick: old Nokia LCD. One olive glass, one dark ink, in steps. Omarchy 4.6 semantic keys.
+mode = "light"
+
+accent = "#131a0c"
+selection = "#222d18"
+selection_foreground = "#b4c495"
+muted = "#3b4929"
+
+background = "#a9ba89"
+dark_background = "#9fb07f"
+darker_background = "#94a575"
+lighter_background = "#b4c495"
+
+foreground = "#161e0e"
+dark_foreground = "#2e3b1f"
+light_foreground = "#131a0c"
+bright_foreground = "#0b1006"
+
+red = "#0b1006"
+yellow = "#27331a"
+orange = "#2a361c"
+green = "#313f21"
+cyan = "#374625"
+blue = "#161f0d"
+magenta = "#3a4828"
+brown = "#2e3a1e"
+
+bright_red = "#0b1006"
+bright_yellow = "#222d17"
+bright_green = "#2b381d"
+bright_cyan = "#313f21"
+bright_blue = "#10170a"
+bright_magenta = "#344223"
+
+active_border_color = "#131a0c"
+active_tab_background = "#94a575"
+hyprland_active_border = "#131a0c"
+hyprland_inactive_border = "#7c8c62"
