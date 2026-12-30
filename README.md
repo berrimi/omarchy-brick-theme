@@ -1,4 +1,5 @@
 # Brick
+[![Listed on Omarchy Theme Marketplace](https://themes.omarchy.org/badge-logo.svg)](https://themes.omarchy.org/themes/brick)
 
 An Omarchy 4.6 theme based on old phone and calculator LCDs: olive glass, dark ink, nothing else.
 
